@@ -1,0 +1,47 @@
+concept,role,domain,vocabulary,match_type,code,description
+bph,anchor,diagnosis,ICD-10-CM,prefix,N40.0,Benign prostatic hyperplasia without lower urinary tract symptoms
+bph,anchor,diagnosis,ICD-10-CM,prefix,N40.1,Benign prostatic hyperplasia with lower urinary tract symptoms
+dutasteride,exposure,medication,RxNorm,exact,228790,Dutasteride (exposed arm)
+finasteride,exposure,medication,RxNorm,exact,25025,Finasteride (active comparator arm)
+temozolomide,primary_outcome,medication,RxNorm,exact,37776,Temozolomide order (primary glioma treatment proxy)
+glioma_c71,secondary_outcome,diagnosis,ICD-10-CM,prefix,C71,Malignant neoplasm of brain
+nc_c67,negative_control,diagnosis,ICD-10-CM,prefix,C67,Malignant neoplasm of bladder
+nc_crc,negative_control,diagnosis,ICD-10-CM,prefix,C18,Malignant neoplasm of colon
+nc_crc,negative_control,diagnosis,ICD-10-CM,prefix,C19,Malignant neoplasm of rectosigmoid junction
+nc_crc,negative_control,diagnosis,ICD-10-CM,prefix,C20,Malignant neoplasm of rectum
+nc_c43,negative_control,diagnosis,ICD-10-CM,prefix,C43,Malignant melanoma of skin
+excl_c60,exclusion,diagnosis,ICD-10-CM,prefix,C60,Malignant neoplasm of penis
+excl_c61,exclusion,diagnosis,ICD-10-CM,prefix,C61,Malignant neoplasm of prostate
+excl_c62,exclusion,diagnosis,ICD-10-CM,prefix,C62,Malignant neoplasm of testis
+excl_c63,exclusion,diagnosis,ICD-10-CM,prefix,C63,Malignant neoplasm of other and unspecified male genital organs
+excl_z907,exclusion,diagnosis,ICD-10-CM,prefix,Z90.7,Acquired absence of genital organs
+excl_f64,exclusion,diagnosis,ICD-10-CM,prefix,F64,Gender identity disorders
+excl_antiandrogen,exclusion,medication,RxNorm,exact,83008,Bicalutamide (androgen-receptor antagonist)
+excl_antiandrogen,exclusion,medication,RxNorm,exact,4508,Flutamide (androgen-receptor antagonist)
+excl_antiandrogen,exclusion,medication,RxNorm,exact,31805,Nilutamide (androgen-receptor antagonist)
+excl_antiandrogen,exclusion,medication,RxNorm,exact,1307298,Enzalutamide (androgen-receptor antagonist)
+excl_antiandrogen,exclusion,medication,RxNorm,exact,1999574,Apalutamide (androgen-receptor antagonist)
+excl_antiandrogen,exclusion,medication,RxNorm,exact,2180325,Darolutamide (androgen-receptor antagonist)
+excl_an500,exclusion,medication,RxNorm,exact,42375,Leuprolide (GnRH agonist; VA class AN500)
+excl_an500,exclusion,medication,RxNorm,exact,50610,Goserelin (GnRH agonist; VA class AN500)
+excl_an500,exclusion,medication,RxNorm,exact,38782,Triptorelin (GnRH agonist; VA class AN500)
+excl_an500,exclusion,medication,RxNorm,exact,50975,Histrelin (GnRH agonist; VA class AN500)
+excl_an500,exclusion,medication,RxNorm,exact,475230,Degarelix (GnRH antagonist; VA class AN500)
+excl_an500,exclusion,medication,RxNorm,exact,2472778,Relugolix (GnRH antagonist; VA class AN500)
+excl_an500,exclusion,medication,RxNorm,exact,1100072,Abiraterone (CYP17A1 inhibitor; VA class AN500)
+excl_an500,exclusion,medication,RxNorm,exact,10324,Tamoxifen (antineoplastic hormone; VA class AN500)
+excl_an500,exclusion,medication,RxNorm,exact,282357,Fulvestrant (antineoplastic hormone; VA class AN500)
+excl_an500,exclusion,medication,RxNorm,exact,2628469,Elacestrant (antineoplastic hormone; VA class AN500)
+hypertension,covariate,diagnosis,ICD-10-CM,prefix,I10,Essential (primary) hypertension
+t2dm,covariate,diagnosis,ICD-10-CM,prefix,E11,Type 2 diabetes mellitus
+ckd,covariate,diagnosis,ICD-10-CM,prefix,N18,Chronic kidney disease
+depression,covariate,diagnosis,ICD-10-CM,prefix,F32,Depressive episode
+nicotine,covariate,diagnosis,ICD-10-CM,prefix,F17,Nicotine dependence
+alcohol,covariate,diagnosis,ICD-10-CM,prefix,F10,Alcohol-related disorders
+allergic_rhin,covariate,diagnosis,ICD-10-CM,prefix,J30,Vasomotor and allergic rhinitis
+asthma,covariate,diagnosis,ICD-10-CM,prefix,J45,Asthma
+atopic_derm,covariate,diagnosis,ICD-10-CM,prefix,L20,Atopic dermatitis
+prior_irrad,covariate,diagnosis,ICD-10-CM,prefix,Z92.3,Personal history of irradiation
+hx_malignancy,covariate,diagnosis,ICD-10-CM,prefix,Z85,Personal history of malignant neoplasm
+tamsulosin,covariate,medication,RxNorm,exact,77492,Tamsulosin (baseline alpha-blocker)
+prazosin,covariate,medication,RxNorm,exact,8629,Prazosin (baseline alpha-blocker)

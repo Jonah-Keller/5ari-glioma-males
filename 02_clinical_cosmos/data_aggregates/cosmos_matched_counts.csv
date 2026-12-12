@@ -1,0 +1,6 @@
+run_label,n_dut,n_fin,achieved_ratio
+primary_tmz,34471,343167,9.955
+secondary_c71,33786,335640,9.934
+negative_control_c67,33264,329306,9.9
+negative_control_crc,33428,331091,9.905
+negative_control_c43,33334,331786,9.953

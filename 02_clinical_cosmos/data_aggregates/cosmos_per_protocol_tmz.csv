@@ -1,0 +1,3 @@
+model,estimate,lcl,ucl,events_dut,events_fin
+pp_unweighted,0.424,0.173,1.041,withheld,withheld
+pp_ipcw,0.425,0.173,1.043,withheld,withheld

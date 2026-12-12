@@ -1,0 +1,77 @@
+section,cell_type,gene,n_cells,value
+"Brain cell classes (Wälchli, %)",Neurons,SRD5A1,15942,8.93865261573203
+"Brain cell classes (Wälchli, %)",Neurons,SRD5A2,15942,0
+"Brain cell classes (Wälchli, %)",Neurons,AR,15942,0.991092711077656
+"Brain cell classes (Wälchli, %)",Neurons,SRD5A3,15942,1.11654748463179
+"Brain cell classes (Wälchli, %)",Stem cells,SRD5A1,2352,7.440476190476191
+"Brain cell classes (Wälchli, %)",Stem cells,SRD5A2,2352,0
+"Brain cell classes (Wälchli, %)",Stem cells,AR,2352,6.8452380952381
+"Brain cell classes (Wälchli, %)",Stem cells,SRD5A3,2352,1.8282312925170099
+"Brain cell classes (Wälchli, %)",Endothelial cells,SRD5A1,6813,5.23998238661383
+"Brain cell classes (Wälchli, %)",Endothelial cells,SRD5A2,6813,0.014677821811243
+"Brain cell classes (Wälchli, %)",Endothelial cells,AR,6813,1.2916483193894
+"Brain cell classes (Wälchli, %)",Endothelial cells,SRD5A3,6813,16.0722148833113
+"Brain cell classes (Wälchli, %)",Oligodendrocytes,SRD5A1,3778,3.9703546850185303
+"Brain cell classes (Wälchli, %)",Oligodendrocytes,SRD5A2,3778,0
+"Brain cell classes (Wälchli, %)",Oligodendrocytes,AR,3778,0.13234515616728398
+"Brain cell classes (Wälchli, %)",Oligodendrocytes,SRD5A3,3778,28.0042350449974
+"Brain cell classes (Wälchli, %)",Fibroblasts,SRD5A1,1140,3.07017543859649
+"Brain cell classes (Wälchli, %)",Fibroblasts,SRD5A2,1140,0
+"Brain cell classes (Wälchli, %)",Fibroblasts,AR,1140,8.7719298245614
+"Brain cell classes (Wälchli, %)",Fibroblasts,SRD5A3,1140,3.94736842105263
+"Brain cell classes (Wälchli, %)",T cells,SRD5A1,1760,2.2159090909090904
+"Brain cell classes (Wälchli, %)",T cells,SRD5A2,1760,0
+"Brain cell classes (Wälchli, %)",T cells,AR,1760,0.28409090909090895
+"Brain cell classes (Wälchli, %)",T cells,SRD5A3,1760,3.125
+"Brain cell classes (Wälchli, %)",Pericytes,SRD5A1,2825,2.08849557522124
+"Brain cell classes (Wälchli, %)",Pericytes,SRD5A2,2825,0
+"Brain cell classes (Wälchli, %)",Pericytes,AR,2825,4.0353982300885
+"Brain cell classes (Wälchli, %)",Pericytes,SRD5A3,2825,4
+"Brain cell classes (Wälchli, %)",Astrocytes,SRD5A1,5488,1.73104956268222
+"Brain cell classes (Wälchli, %)",Astrocytes,SRD5A2,5488,0
+"Brain cell classes (Wälchli, %)",Astrocytes,AR,5488,0.127551020408163
+"Brain cell classes (Wälchli, %)",Astrocytes,SRD5A3,5488,0.8746355685131201
+"Brain cell classes (Wälchli, %)",Smooth muscle cells,SRD5A1,5605,1.67707404103479
+"Brain cell classes (Wälchli, %)",Smooth muscle cells,SRD5A2,5605,0
+"Brain cell classes (Wälchli, %)",Smooth muscle cells,AR,5605,9.84834968777877
+"Brain cell classes (Wälchli, %)",Smooth muscle cells,SRD5A3,5605,3.978590544157
+"Brain cell classes (Wälchli, %)",Microglia and Macrophages,SRD5A1,33630,1.2072554267023499
+"Brain cell classes (Wälchli, %)",Microglia and Macrophages,SRD5A2,33630,0.011894142134998
+"Brain cell classes (Wälchli, %)",Microglia and Macrophages,AR,33630,0.20814748736247402
+"Brain cell classes (Wälchli, %)",Microglia and Macrophages,SRD5A3,33630,3.1638418079096002
+"Normal brain (GTEx, TPM)",Frontal cortex (BA9),SRD5A1,269,9.987
+"Normal brain (GTEx, TPM)",Frontal cortex (BA9),SRD5A2,269,0.013
+"Normal brain (GTEx, TPM)",Frontal cortex (BA9),AR,269,0.617
+"Normal brain (GTEx, TPM)",Frontal cortex (BA9),SRD5A3,269,4.845
+"Normal brain (GTEx, TPM)",Hippocampus,SRD5A1,255,5.797
+"Normal brain (GTEx, TPM)",Hippocampus,SRD5A2,255,0.022
+"Normal brain (GTEx, TPM)",Hippocampus,AR,255,0.303
+"Normal brain (GTEx, TPM)",Hippocampus,SRD5A3,255,4.454
+"Normal brain (GTEx, TPM)",Hypothalamus,SRD5A1,257,6.576
+"Normal brain (GTEx, TPM)",Hypothalamus,SRD5A2,257,0.043
+"Normal brain (GTEx, TPM)",Hypothalamus,AR,257,1.077
+"Normal brain (GTEx, TPM)",Hypothalamus,SRD5A3,257,4.451
+"Normal brain (GTEx, TPM)",Amygdala,SRD5A1,181,5.515
+"Normal brain (GTEx, TPM)",Amygdala,SRD5A2,181,0.016
+"Normal brain (GTEx, TPM)",Amygdala,AR,181,0.262
+"Normal brain (GTEx, TPM)",Amygdala,SRD5A3,181,3.242
+"Normal brain (GTEx, TPM)",Caudate,SRD5A1,300,4.439
+"Normal brain (GTEx, TPM)",Caudate,SRD5A2,300,0.015
+"Normal brain (GTEx, TPM)",Caudate,AR,300,0.542
+"Normal brain (GTEx, TPM)",Caudate,SRD5A3,300,4.06
+"Normal brain (GTEx, TPM)",Substantia nigra,SRD5A1,183,4.778
+"Normal brain (GTEx, TPM)",Substantia nigra,SRD5A2,183,0.026
+"Normal brain (GTEx, TPM)",Substantia nigra,AR,183,0.925
+"Normal brain (GTEx, TPM)",Substantia nigra,SRD5A3,183,4.51
+"Normal brain (GTEx, TPM)",Cerebellum,SRD5A1,266,9.458
+"Normal brain (GTEx, TPM)",Cerebellum,SRD5A2,266,0.096
+"Normal brain (GTEx, TPM)",Cerebellum,AR,266,0.276
+"Normal brain (GTEx, TPM)",Cerebellum,SRD5A3,266,4.117
+Pos. ctrl (GTEx),Prostate,SRD5A1,282,2.811
+Pos. ctrl (GTEx),Prostate,SRD5A2,282,27.169
+Pos. ctrl (GTEx),Prostate,AR,282,22.121
+Pos. ctrl (GTEx),Prostate,SRD5A3,282,4.533
+Pos. ctrl (GTEx),Liver,SRD5A1,262,13.384
+Pos. ctrl (GTEx),Liver,SRD5A2,262,11.861
+Pos. ctrl (GTEx),Liver,AR,262,15.051
+Pos. ctrl (GTEx),Liver,SRD5A3,262,2.609

@@ -1,0 +1,2 @@
+gene,contrast,n_patients,median_a,median_b,ratio,p
+SRD5A1,myeloid vs malignant,20,0.0695,0.1651,0.42,9.54e-06

@@ -1,0 +1,23 @@
+tissue,step,gene,pct,floor_srd5a2,fold_over_floor,n_detected,n_nuclei
+SVZ,de novo synthesis (cholesterol → androgen),STAR,0.3219,0.1334,2.41,70,21746
+SVZ,de novo synthesis (cholesterol → androgen),CYP11A1,0.2437,0.1334,1.83,53,21746
+SVZ,de novo synthesis (cholesterol → androgen),CYP17A1,0.1104,0.1334,0.83,24,21746
+SVZ,de novo synthesis (cholesterol → androgen),HSD3B1,0.115,0.1334,0.86,25,21746
+SVZ,de novo synthesis (cholesterol → androgen),HSD3B2,0.0092,0.1334,0.07,2,21746
+SVZ,terminal conversion,HSD17B3,0.8875,0.1334,6.66,193,21746
+SVZ,terminal conversion,AKR1C3,1.0071,0.1334,7.55,219,21746
+SVZ,terminal conversion,SRD5A1,5.6562,0.1334,42.41,1230,21746
+SVZ,receptor,AR,3.8168,0.1334,28.62,830,21746
+SVZ,contrast,CYP19A1,0.8185,0.1334,6.14,178,21746
+SVZ,assay floor,SRD5A2,0.1334,0.1334,1,29,21746
+Tumor,de novo synthesis (cholesterol → androgen),STAR,0.453,0.2347,1.93,222,49003
+Tumor,de novo synthesis (cholesterol → androgen),CYP11A1,0.2877,0.2347,1.23,141,49003
+Tumor,de novo synthesis (cholesterol → androgen),CYP17A1,0.1143,0.2347,0.49,56,49003
+Tumor,de novo synthesis (cholesterol → androgen),HSD3B1,0.0204,0.2347,0.09,10,49003
+Tumor,de novo synthesis (cholesterol → androgen),HSD3B2,0.0184,0.2347,0.08,9,49003
+Tumor,terminal conversion,HSD17B3,0.2061,0.2347,0.88,101,49003
+Tumor,terminal conversion,AKR1C3,0.4959,0.2347,2.11,243,49003
+Tumor,terminal conversion,SRD5A1,9.2953,0.2347,39.61,4555,49003
+Tumor,receptor,AR,12.7951,0.2347,54.52,6270,49003
+Tumor,contrast,CYP19A1,0.8836,0.2347,3.77,433,49003
+Tumor,assay floor,SRD5A2,0.2347,0.2347,1,115,49003

@@ -1,0 +1,13 @@
+{
+  "files": {
+    "GBM_AR_counts.csv": "5557c09e2e91488a6195af2f203620556c2e15085e757226ec123076e0e3a59f",
+    "GBM_AR_curve.csv": "f723b2c76475c40afe39712e98049c7d9f6ed91aa0fc7c2759044aafe584c8a6",
+    "GBM_SRD5A1_counts.csv": "a704fe2d6c65ab4d9478ec9954c1b698aa59bc286871ca804c5f996b01e9fa94",
+    "GBM_SRD5A1_curve.csv": "3214dd04f47bb611c6db0f76a4fd4889e6134a126be1835ed3405d5876107344",
+    "HGG_AR_counts.csv": "92d3be99ef9da6a613e9c42f6a6224918452f7fca903bcd3f2579f6d90c7d057",
+    "HGG_AR_curve.csv": "448c55d89835a3ef62cba279dcb80f597a3270be18e445688fee015a0aa2faee",
+    "HGG_SRD5A1_counts.csv": "a32f076a234f1ca14c080a8af013fc794b940051ea5692203cd4e1ed96a7c2f7",
+    "HGG_SRD5A1_curve.csv": "f3684f7a5b22ce7463bffca7f60da10ec9688d1cb9541b6010e3d13aa93deb31",
+    "summary.csv": "830243b1305b54be3609d84dc28a2f2263ffc67ea8a285b8d1346d0168f74f79"
+  }
+}

@@ -1,0 +1,8 @@
+run_label,outcome,model,estimate,lcl,ucl,events_dut,events_fin
+primary_tmz,tmz,itt_cox,0.463,0.189,1.136,1–10,107
+primary_tmz,tmz,itt_cox_days183_365,0.98,0.299,3.216,withheld,withheld
+primary_tmz,tmz,itt_cox_after_year1,0.258,0.063,1.054,withheld,withheld
+secondary_c71,c71,itt_cox,0.5,0.297,0.842,15,303
+negative_control_c67,nc_c67,itt_cox,0.854,0.714,1.022,131,1555
+negative_control_crc,nc_crc,itt_cox,0.925,0.75,1.14,97,1105
+negative_control_c43,nc_c43,itt_cox,1.141,0.948,1.373,127,1102

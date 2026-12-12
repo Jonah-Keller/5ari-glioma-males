@@ -1,0 +1,8 @@
+gene,n_detected,n_samples,pct_detected,role
+ACTB,99,99,100,Reference
+AKR1C2,81,99,81.8,Androgen pathway
+AKR1C3,99,99,100,Androgen pathway
+AKR1D1,72,99,72.7,Androgen pathway
+HSD11B1,63,99,63.6,Androgen pathway
+SRD5A1,18,99,18.2,SRD5A1
+SRD5A3,73,99,73.7,SRD5A3

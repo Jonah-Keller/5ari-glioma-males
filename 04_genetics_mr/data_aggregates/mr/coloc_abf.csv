@@ -1,0 +1,4 @@
+outcome,nsnps,PP0,PP1,PP2,PP3,PP4,min_p_outcome
+MVP_brain,2503,0,0.852,0,0.131,0.017,0.000291
+FinnGen_GBM,2447,0,0.813,0,0.161,0.026,0.00397
+FinnGen_brain,2447,0,0.828,0,0.158,0.015,0.000865

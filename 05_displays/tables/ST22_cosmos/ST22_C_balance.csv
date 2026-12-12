@@ -1,0 +1,37 @@
+Covariate,Finasteride (matching-weighted),Dutasteride,SMD before matching,SMD after matching
+"Age, years, mean (SD)",68.1 (7.3),68.1 (7.3),-0.026,0.001
+Race: White,70.4%,70.5%,0.008,0.001
+Race: Black,7.6%,7.5%,-0.085,-0.002
+Race: Asian,3.8%,3.8%,0.003,0.000
+BMI 25–30 kg/m²,38.3%,38.6%,0.042,0.005
+BMI ≥30 kg/m²,35.8%,35.9%,-0.011,0.003
+BMI missing,5.9%,5.6%,0.071,-0.014
+Hypertension,67.2%,67.2%,-0.118,0.001
+Type 2 diabetes,27.9%,27.7%,-0.122,-0.005
+Chronic kidney disease,14.9%,14.7%,-0.146,-0.004
+Depression,9.9%,9.8%,-0.067,-0.003
+Nicotine dependence,8.8%,8.7%,-0.084,-0.003
+Alcohol-related disorders,3.3%,3.2%,-0.083,-0.002
+Allergic rhinitis,13.1%,13.1%,0.017,0.002
+Asthma,10.2%,10.1%,-0.028,-0.001
+Atopic dermatitis,1.6%,1.6%,-0.002,-0.002
+Prior irradiation,0.4%,0.4%,-0.026,0.000
+History of malignancy,12.0%,11.9%,-0.055,-0.003
+Tamsulosin,70.7%,70.5%,-0.043,-0.006
+Prazosin,0.5%,0.5%,-0.035,0.000
+Race: unknown,14.7%,14.7%,0.100,0.001
+BMI timing unknown,2.0%,2.0%,-0.098,-0.002
+"Hypertension, timing unknown",3.1%,3.1%,0.009,-0.001
+"Type 2 diabetes, timing unknown",2.4%,2.4%,0.032,-0.001
+"Chronic kidney disease, timing unknown",2.2%,2.2%,0.046,-0.001
+"Depression, timing unknown",2.5%,2.5%,0.051,-0.001
+"Nicotine dependence, timing unknown",2.1%,2.1%,0.051,-0.002
+"Alcohol-related disorders, timing unknown",2.0%,2.0%,0.058,-0.001
+"Allergic rhinitis, timing unknown",2.6%,2.6%,0.057,-0.001
+"Asthma, timing unknown",2.3%,2.3%,0.057,-0.001
+"Atopic dermatitis, timing unknown",2.0%,1.9%,0.067,-0.002
+"Prior irradiation, timing unknown",1.9%,1.9%,0.066,-0.002
+"History of malignancy, timing unknown",2.0%,2.0%,0.061,-0.002
+"Tamsulosin, timing unknown",1.2%,1.1%,-0.059,-0.001
+"Prazosin, timing unknown",1.9%,1.9%,0.066,-0.001
+Prior finasteride,5.2%,5.0%,-0.608,-0.004

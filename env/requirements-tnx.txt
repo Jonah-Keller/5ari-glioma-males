@@ -1,0 +1,3 @@
+# TriNetX patient-level pipeline (01_clinical_trinetx/02_patient_level_tte/): Python side.
+# The scripts use the standard library plus duckdb. Install: pip install -r env/requirements-tnx.txt (see REPRODUCE.md).
+duckdb==2.0.1

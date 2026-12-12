@@ -1,0 +1,13 @@
+group,time,n_risk
+quartile=Q1,0,211
+quartile=Q1,12,134
+quartile=Q1,24,74
+quartile=Q1,36,45
+quartile=Q1,48,28
+quartile=Q1,60,20
+quartile=Q4,0,211
+quartile=Q4,12,130
+quartile=Q4,24,44
+quartile=Q4,36,22
+quartile=Q4,48,11
+quartile=Q4,60,9

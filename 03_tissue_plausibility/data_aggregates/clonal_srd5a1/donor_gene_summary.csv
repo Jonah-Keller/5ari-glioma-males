@@ -1,0 +1,16 @@
+set,donor,gate,K_testable,n_matched_genes,tested,n_below,all_subclones,n_enriched
+wu_multiome,6419,PASS,3,2639,TRUE,0,TRUE,0
+wu_multiome,6425,PASS,3,2659,TRUE,0,TRUE,0
+wu_multiome,6434,PASS,1,2812,FALSE,,,
+wu_multiome,6467,PASS,8,2354,TRUE,0,TRUE,0
+wu_multiome,6509,PASS,1,2368,FALSE,,,
+wu_multiome,6514,PASS,8,2378,TRUE,0,TRUE,0
+oh_gbmp,GN15,PASS,1,2088,FALSE,,,
+oh_gbmp,GN16,PASS,1,2401,FALSE,,,
+oh_gbmp,GN17,PASS,7,2170,TRUE,0,TRUE,1
+oh_gbmp,GN18,PASS,8,2434,TRUE,0,TRUE,0
+oh_gbmp,GN2,PASS,1,2520,FALSE,,,
+oh_gbmp,GN20,PASS,5,2164,TRUE,0,TRUE,0
+oh_gbmp,GN3,PASS,3,2199,TRUE,0,TRUE,1
+oh_gbmp,GN6,not tested,0,3659,FALSE,,,
+oh_gbmp,GN8,not tested,0,2759,FALSE,,,

@@ -1,0 +1,17 @@
+name: 5ari-glioma
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - anndata
+  - scanpy
+  - h5py
+  - lxml
+  - pypdf
+  - pyarrow

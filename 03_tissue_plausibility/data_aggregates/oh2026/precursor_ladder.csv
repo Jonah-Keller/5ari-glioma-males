@@ -1,0 +1,6 @@
+gene,step,design,n_a,n_b,med_a,med_b,p
+SRD5A1,SVZ_control -> SVZ_GBMpatient,unpaired,8,35,2.67,3.7,0.0672
+SRD5A1,SVZ_GBMpatient -> GBM,paired,34,34,3.73,6.43,1.25e-05
+SRD5A1,SVZ_control -> GBM,unpaired,8,94,2.67,5.78,0.000136
+AR,SVZ_GBMpatient -> GBM,paired,34,34,5.99,13.55,6.47e-06
+AR,SVZ_control -> GBM,unpaired,8,94,4.52,11.61,0.00366

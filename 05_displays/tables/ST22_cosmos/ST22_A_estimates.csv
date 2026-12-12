@@ -1,0 +1,8 @@
+Analysis,Outcome,HR (dutasteride vs finasteride),95% CI lower,95% CI upper,"Events, dutasteride","Events, finasteride",Matched dutasteride (n),Matched finasteride (n)
+Intention-to-treat analogue (primary),"Glioma, temozolomide-treated",0.463,0.189,1.136,1–10,107,"34,471","343,167"
+Intention-to-treat analogue,Recorded glioma diagnosis (C71),0.500,0.297,0.842,15,303,"33,786","335,640"
+"Per-protocol (censored at switch), IPCW-weighted","Glioma, temozolomide-treated",0.425,0.173,1.043,withheld,withheld,"34,471","343,167"
+"Per-protocol (censored at switch), unweighted","Glioma, temozolomide-treated",0.424,0.173,1.041,withheld,withheld,"34,471","343,167"
+Intention-to-treat analogue,Negative control: bladder cancer (C67),0.854,0.714,1.022,131,"1,555","33,264","329,306"
+Intention-to-treat analogue,Negative control: colorectal cancer (C18–C20),0.925,0.750,1.140,97,"1,105","33,428","331,091"
+Intention-to-treat analogue,Negative control: melanoma (C43),1.141,0.948,1.373,127,"1,102","33,334","331,786"

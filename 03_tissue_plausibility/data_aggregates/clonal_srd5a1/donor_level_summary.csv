@@ -1,0 +1,4 @@
+scope,tested,all_subclones,prop,ci_lo,ci_hi,subclones_tested,subclones_below,donors_enriched,reading
+Wu 2025 Multiome,4,4,1,0.398,1,22,0,0,maintained across subclones
+Oh 2026 primary GBM,4,4,1,0.398,1,23,0,2,maintained across subclones
+Wu 2025 Multiome + Oh 2026,8,8,1,0.631,1,45,0,2,maintained across subclones

@@ -1,0 +1,6 @@
+Estimate,Source table,Role,HR,95% CI lower,95% CI upper,E-value (point),E-value (CI limit)
+"Dutasteride vs untreated BPH, matched",Supplementary Table 7,Secondary matched,0.441,0.330,0.588,3.96,2.79
+"Dutasteride vs finasteride, matched",Supplementary Table 7,Primary active-comparator,0.478,0.361,0.633,3.60,2.54
+"Dutasteride, mutually adjusted Cox",Supplementary Table 6,Principal Cox model,0.525,0.454,0.608,3.22,2.67
+"Any 5-ARI vs untreated BPH, matched",Supplementary Table 7,Secondary matched,0.805,0.748,0.867,1.79,1.57
+Prior irradiation (benchmark),Supplementary Table 6,Positive benchmark,2.199,1.774,2.726,3.82,2.95

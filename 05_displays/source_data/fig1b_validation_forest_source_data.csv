@@ -1,0 +1,4 @@
+database_and_design,hr,ci_low,ci_high,source
+"TriNetX, platform cohort",0.478,0.361,0.633,TriNetX Research-USA platform (dutasteride vs finasteride)
+"TriNetX, per-protocol",0.556,0.335,0.922,"TriNetX patient-level TTE (1:4 PSM, PP-IPCW)"
+"Epic Cosmos, per-protocol",0.425,0.173,1.043,"Epic Cosmos external validation (1:20 PSM, PP-IPCW)"

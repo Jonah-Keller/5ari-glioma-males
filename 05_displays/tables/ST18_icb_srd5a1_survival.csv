@@ -1,0 +1,2 @@
+Model,Term,HR (per SD),95% CI lower,95% CI upper,P,Patients (n),Events (n),Global proportional-hazards P
+"Multivariable Cox model: SRD5A1 + mesenchymal subtype, treatment setting, MGMT promoter status, age and sex (Supplementary Fig. 4)",SRD5A1 (per SD),1.639,1.076,2.498,0.0215,38,36,0.0112

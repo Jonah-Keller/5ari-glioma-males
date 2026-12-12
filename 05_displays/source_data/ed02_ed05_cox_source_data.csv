@@ -1,0 +1,16 @@
+model,covariate,hr,lo,hi,p
+bph_cox_glioma,testosterone,1.037,0.895,1.201,0.6331
+psa_cox_glioma,Dutasteride,0.493,0.394,0.616,0.0001
+psa_cox_glioma,Age at Index,1.044,1.041,1.047,0.0001
+psa_cox_glioma,finasteride,1.036,0.904,1.188,0.6097
+psa_cox_glioma,Personal history of irradiation,2.251,1.804,2.809,0.0001
+psa_cox_glioma,tamsulosin,1.489,1.378,1.609,0.0001
+psa_cox_glioma,prazosin,1.554,1.001,2.412,0.0495
+psa_cox_glioma,spironolactone,1.969,1.743,2.223,0.0001
+psa_cox_glioma,testosterone,0.985,0.849,1.144,0.8460
+psa_cox_glioma,tadalafil,1.163,1.05,1.289,0.0038
+psa_cox_glioma,Beta-blocker class,1.57,1.49,1.654,0.0001
+psa_cox_glioma,Atopic dermatitis,1.058,0.807,1.387,0.6845
+psa_cox_glioma,Asthma,1.406,1.289,1.533,0.0001
+psa_cox_glioma,Vasomotor and allergic rhinitis,0.825,0.761,0.893,0.0001
+psa_cox_glioma,Benign prostatic hyperplasia,0.961,0.897,1.03,0.2593

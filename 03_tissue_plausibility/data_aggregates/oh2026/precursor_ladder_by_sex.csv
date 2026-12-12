@@ -1,0 +1,8 @@
+sex,gene,step,design,n_a,n_b,med_a,med_b,p
+Male,SRD5A1,SVZ_control -> SVZ_GBMpatient,unpaired,6,23,2.51,3.79,0.0263
+Male,SRD5A1,SVZ_GBMpatient -> GBM,paired,22,22,3.85,6.14,0.00468
+Male,SRD5A1,SVZ_control -> GBM,unpaired,6,52,2.51,5.83,0.000541
+Female,SRD5A1,SVZ_GBMpatient -> GBM,paired,11,11,3.7,6.59,0.000977
+Male,AR,SVZ_GBMpatient -> GBM,paired,22,22,5.61,10.98,0.00285
+Male,AR,SVZ_control -> GBM,unpaired,6,52,2.65,10.42,0.0111
+Female,AR,SVZ_GBMpatient -> GBM,paired,11,11,6.14,18.14,0.00293

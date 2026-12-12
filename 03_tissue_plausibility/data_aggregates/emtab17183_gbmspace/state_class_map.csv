@@ -1,0 +1,118 @@
+source,label,state_class
+metacell,Oligodendrocytes,non_malignant
+metacell,Macrophages,non_malignant
+metacell,OPC-like,dev_like
+metacell,AC-progenitor-like,ac_prog
+metacell,Proliferative,proliferative
+metacell,Hypoxic,ac_gliosis_hypoxia
+metacell,NPC-neuronal-like,dev_like
+metacell,OPC-NPC-like,dev_like
+metacell,AC-gliosis-like,ac_gliosis_hypoxia
+metacell,Neurons (Exc),non_malignant
+metacell,Neurons (Inh),non_malignant
+metacell,OPCs,non_malignant
+metacell,Gliosis-like,ac_gliosis_hypoxia
+metacell,Lymphocytes,non_malignant
+metacell,OPC-neuronal-like,dev_like
+metacell,Vascular-associated,non_malignant
+metacell,Astrocytes,non_malignant
+metacell,Undefined,excluded
+snRNA,AC progenitor-like 1,ac_prog
+snRNA,AC progenitor-like 2,ac_prog
+snRNA,AC progenitor-like 3,ac_prog
+snRNA,AC progenitor-like 4,ac_prog
+snRNA,AC-gliosis-like 1,ac_gliosis_hypoxia
+snRNA,AC-gliosis-like 2,ac_gliosis_hypoxia
+snRNA,AC-gliosis-like 3,ac_gliosis_hypoxia
+snRNA,AC-gliosis-like 4,ac_gliosis_hypoxia
+snRNA,Ambiguous (TAMs),non_malignant
+snRNA,Ambiguous (astrocytes),non_malignant
+snRNA,Ambiguous (lymphocyte),non_malignant
+snRNA,Ambiguous (neurons),non_malignant
+snRNA,Ambiguous (oligo.),non_malignant
+snRNA,Ambiguous (vascular),non_malignant
+snRNA,Angiogenic TAMs,non_malignant
+snRNA,Anti-inflammatory TAMs,non_malignant
+snRNA,Astrocyte-like TAMs,non_malignant
+snRNA,B cells,non_malignant
+snRNA,CD4+ TEM cells,non_malignant
+snRNA,CD8+ T cells,non_malignant
+snRNA,CD8+ T cells (cytotoxic),non_malignant
+snRNA,Deep layer astrocytes,non_malignant
+snRNA,Dendritic cells,non_malignant
+snRNA,Endothelial (CNA-associated),non_malignant
+snRNA,Endothelial (Other),non_malignant
+snRNA,Endothelial (arteriole),non_malignant
+snRNA,Endothelial (capillary),non_malignant
+snRNA,Endothelial (venule),non_malignant
+snRNA,Exc L2-3 IT,non_malignant
+snRNA,Exc L4 IT,non_malignant
+snRNA,Exc L4-5 IT,non_malignant
+snRNA,Exc L5 ET,non_malignant
+snRNA,Exc L5-6 NP,non_malignant
+snRNA,Exc L6 Car3,non_malignant
+snRNA,Exc L6 IT,non_malignant
+snRNA,Exc L6CT,non_malignant
+snRNA,Exc L6b,non_malignant
+snRNA,Gliosis-like,ac_gliosis_hypoxia
+snRNA,HSP-response T cells,non_malignant
+snRNA,Homeostatic astrocytes 2,non_malignant
+snRNA,Hypoxic 1,ac_gliosis_hypoxia
+snRNA,Hypoxic 2,ac_gliosis_hypoxia
+snRNA,IFN-response T cells,non_malignant
+snRNA,Inflammatory astrocytes 1,non_malignant
+snRNA,Inflammatory astrocytes 2,non_malignant
+snRNA,Inh Chandelier,non_malignant
+snRNA,Inh LAMP5,non_malignant
+snRNA,Inh PAX6,non_malignant
+snRNA,Inh PVALB,non_malignant
+snRNA,Inh RELN,non_malignant
+snRNA,Inh SST,non_malignant
+snRNA,Inh SST (Chodl),non_malignant
+snRNA,Inh VIP,non_malignant
+snRNA,Interferon TAMs,non_malignant
+snRNA,Monocytes,non_malignant
+snRNA,NK cells 1,non_malignant
+snRNA,NK cells 2,non_malignant
+snRNA,NPC-neuronal-like 1,dev_like
+snRNA,NPC-neuronal-like 2,dev_like
+snRNA,NPC-neuronal-like 3,dev_like
+snRNA,NPC-neuronal-like 4,dev_like
+snRNA,NPC-neuronal-like 5,dev_like
+snRNA,Naïve T cells,non_malignant
+snRNA,Neural-support astrocytes,non_malignant
+snRNA,OPC-NPC-like 1,dev_like
+snRNA,OPC-NPC-like 2,dev_like
+snRNA,OPC-NPC-like 3,dev_like
+snRNA,OPC-like 1,dev_like
+snRNA,OPC-like 2,dev_like
+snRNA,OPC-like 3,dev_like
+snRNA,OPC-like 4,dev_like
+snRNA,OPC-like 5,dev_like
+snRNA,OPC-neuronal-like,dev_like
+snRNA,OPCs,non_malignant
+snRNA,OPCs (differentiating),non_malignant
+snRNA,Oligodendrocytes 1,non_malignant
+snRNA,Oligodendrocytes 2,non_malignant
+snRNA,Pericytes 1,non_malignant
+snRNA,Pericytes 2,non_malignant
+snRNA,Plasma cells,non_malignant
+snRNA,Pro-inflammatory TAMs,non_malignant
+snRNA,Proliferative AC-OPC-like,proliferative
+snRNA,Proliferative NPC-OPC-like,proliferative
+snRNA,Proliferative T cells,non_malignant
+snRNA,Proliferative TAMs,non_malignant
+snRNA,Proliferative nIPC-like,proliferative
+snRNA,RTN1+ TAMs,non_malignant
+snRNA,Resident BAM TAMs,non_malignant
+snRNA,Resident-TAMs,non_malignant
+snRNA,Stress-response TAMs,non_malignant
+snRNA,T reg,non_malignant
+snRNA,Undefined 1,non_malignant
+snRNA,Undefined 2,non_malignant
+snRNA,Undefined 3,non_malignant
+snRNA,Undefined 4,non_malignant
+snRNA,Undefined 5,non_malignant
+snRNA,Undefined 6,non_malignant
+snRNA,Undefined 7,non_malignant
+snRNA,VLMC,non_malignant

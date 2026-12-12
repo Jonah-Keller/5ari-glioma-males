@@ -1,0 +1,33 @@
+Supplementary Table 24 | SRD5A1 drug-target Mendelian randomization
+Odds ratios per 1 SD higher genetically predicted cortical SRD5A1 expression. These estimates do not measure a pharmacological drug effect. Outcome definitions are kept separate.
+
+A Primary estimates and LD-aware sensitivity
+Outcome,Cases,Estimator,Variants,OR,95% CI lower,95% CI upper,P value
+MVP Phe_191_11,"1,451",Primary Wald ratio,1,1.001,0.858,1.167,0.988
+FinnGen C3_GBM,467,Primary Wald ratio,1,1.002,0.783,1.282,0.987
+FinnGen C3_BRAIN_WIDE,"1,987",Primary Wald ratio,1,0.984,0.873,1.110,0.794
+MVP Phe_191_11,"1,451",LD-aware IVW,5,1.038,0.904,1.192,0.599
+FinnGen C3_GBM,467,LD-aware IVW,5,1.054,0.851,1.305,0.632
+FinnGen C3_BRAIN_WIDE,"1,987",LD-aware IVW,5,1.006,0.907,1.116,0.910
+
+B Colocalization of cortical SRD5A1 expression and outcome
+Outcome,Variants,PP0,PP1,PP2,PP3,PP4,Minimum outcome P
+MVP Phe_191_11,"2,503",0.000,0.852,0.000,0.131,0.017,2.91E-04
+FinnGen C3_GBM,"2,447",0.000,0.813,0.000,0.161,0.026,0.0040
+FinnGen C3_BRAIN_WIDE,"2,447",0.000,0.828,0.000,0.158,0.015,8.65E-04
+
+C Returned SRD5A2 signals and instrument eligibility
+Tissue dataset,Lead variant,eQTL P value,F statistic,Eligibility
+GTEx liver,rs34494132,1.89E-04,14.49,No eligible instrument
+GTEx prostate,rs541263,1.90E-05,19.18,No eligible instrument
+
+Notes
+"Primary instrument: rs824810, MetaBrain cortical cis-eQTL, F = 421. Primary estimates use the Wald ratio and its first-order standard error. MVP Phe_191_11 is a C71 brain-cancer endpoint; FinnGen C3_GBM is glioblastoma; C3_BRAIN_WIDE is a broader endpoint. They are not three interchangeable GBM replications."
+"The five-variant sensitivity uses rs824810, rs11740537, rs508415, rs16877779 and rs116711598, selected from the conditional eQTL series. Marginal exposure and outcome effects are combined with generalized IVW using effect-allele-aligned signed LD from a 525-person 1000 Genomes European reference panel. These signals are not assumed to have zero pairwise LD."
+"With 50% shrinkage of the LD matrix toward identity, the sensitivity ORs (95% CIs) were 1.037 (0.916–1.174) for MVP, 1.053 (0.869–1.276) for FinnGen GBM and 1.006 (0.916–1.104) for FinnGen broad brain cancer."
+"Colocalization used coloc.abf with its single-causal-variant-per-trait assumption and default priors. PP0: neither trait associated; PP1: expression only; PP2: outcome only; PP3: distinct variants; PP4: shared variant. Low PP4 with predominant PP1 does not establish absence of a causal effect, particularly with limited outcome signal and multiple expression signals. Probabilities are rounded and may not sum exactly to one."
+SRD5A2 availability rows show the returned liver and prostate signals. Neither meets the declared P < 5 × 10⁻⁸ and F ≥ 10 criteria; the remaining inspected tissue datasets did not supply a usable SRD5A2 instrument. Missing signals are not evidence of zero expression or zero effect. The inspected resources cannot support a direct SRD5A1-versus-SRD5A2 genetic comparison.
+Transfer from cortical expression to pharmacological enzyme inhibition was not established.
+"Source: cortical SRD5A1 cis-eQTL (MetaBrain) and glioma GWAS summary statistics (MVP, FinnGen R13)."
+Exposure resource: de Klein et al. Nature Genetics 2023 (doi:10.1038/s41588-023-01300-6). Outcome GWAS summary statistics are sex-combined.
+"Abbreviations: OR, odds ratio; CI, confidence interval; LD, linkage disequilibrium."

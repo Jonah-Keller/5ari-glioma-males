@@ -1,0 +1,3 @@
+dataset,rsid,p_x,F_stat,instrumentable
+GTEx_liver,rs34494132,0.00018899,14.4917123897358,FALSE
+GTEx_prostate,rs541263,1.90314e-05,19.1814030177627,FALSE

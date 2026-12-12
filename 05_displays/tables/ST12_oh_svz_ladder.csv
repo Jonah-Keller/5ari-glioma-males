@@ -1,0 +1,41 @@
+"Supplementary Table 12 | Paired bulk subventricular zone and glioblastoma expression (Oh et al., GSE301596)"
+"Bulk RNA sequencing of matched tumor-free subventricular zone (SVZ) and glioblastoma within the same patient (n = 34 paired patients: 22 males, 11 females, and 1 patient with indeterminate inferred sex), plus cortex (n = 16) and non-glioma control SVZ specimens (n = 8; 6 males, 2 females: female control-SVZ contrasts omitted from block C owing to n = 2). Replicates were averaged within patient and tissue; sex was inferred from XIST versus Y-linked transcripts. Primary paired model (block D): empirical Bayes limma on per-patient log2(GBM + 1) − log2(own tumor-free SVZ + 1) across 22,113 genes with Benjamini–Hochberg FDR. In bulk tissue, paired SVZ-to-tumor differences reflect both tumor biology and tissue-composition change."
+
+A Expression by tissue group (patient-level TPM)
+Gene,Tissue,Patients (n),Median (TPM),25th percentile (TPM),75th percentile (TPM),Detected ≥1 TPM (%)
+AR,Cortex,16,3.390,2.49,4.44,94
+AR,Glioblastoma (grade IV),94,11.610,7.38,19.25,99
+AR,SVZ (tumor-free),43,5.840,3.23,8.46,98
+SRD5A1,Cortex,16,5.150,4.12,6.26,100
+SRD5A1,Glioblastoma (grade IV),94,5.780,4.17,7.32,100
+SRD5A1,SVZ (tumor-free),43,3.620,2.76,4.34,98
+SRD5A2,Cortex,16,0.010,0,0.02,0
+SRD5A2,Glioblastoma (grade IV),94,0.030,0,0.1,5
+SRD5A2,SVZ (tumor-free),43,0.010,0,0.06,0
+
+"B SVZ-to-tumor expression ladder (overall, TPM)"
+Gene,Contrast,Test design,Group A (n),Group B (n),Group A median (TPM),Group B median (TPM),P
+SRD5A1,SVZ (control) → SVZ (GBM patient),unpaired,8,35,2.670,3.700,0.067
+SRD5A1,SVZ (GBM patient) → GBM,paired,34,34,3.730,6.430,1.25E-05
+SRD5A1,SVZ (control) → GBM,unpaired,8,94,2.670,5.780,1.36E-04
+AR,SVZ (GBM patient) → GBM,paired,34,34,5.990,13.550,6.47E-06
+AR,SVZ (control) → GBM,unpaired,8,94,4.520,11.610,0.0037
+
+C SVZ-to-tumor expression ladder by inferred sex (TPM)
+Inferred sex,Gene,Contrast,Test design,Group A (n),Group B (n),Group A median (TPM),Group B median (TPM),P
+Male,SRD5A1,SVZ (control) → SVZ (GBM patient),unpaired,6,23,2.510,3.790,0.026
+Male,SRD5A1,SVZ (GBM patient) → GBM,paired,22,22,3.850,6.140,0.0047
+Male,SRD5A1,SVZ (control) → GBM,unpaired,6,52,2.510,5.830,5.41E-04
+Female,SRD5A1,SVZ (GBM patient) → GBM,paired,11,11,3.700,6.590,9.77E-04
+Male,AR,SVZ (GBM patient) → GBM,paired,22,22,5.610,10.980,0.0029
+Male,AR,SVZ (control) → GBM,unpaired,6,52,2.650,10.420,0.011
+Female,AR,SVZ (GBM patient) → GBM,paired,11,11,6.140,18.140,0.0029
+
+D Primary paired limma model by sex and sex-by-tissue interaction
+Gene,Male log2 FC,Male FDR,Female log2 FC,Female FDR,Sex interaction log2 FC,Sex interaction P,Sex interaction FDR
+AR,0.850,0.0035,1.550,0.0067,0.700,0.074,1.000
+SRD5A1,0.490,0.015,0.830,0.020,0.340,0.206,1.000
+
+Notes
+Source: public bulk RNA-seq TPM data of Oh et al. (GEO GSE301596); analysis of this study.
+"Abbreviations: FDR, false discovery rate; TPM, transcripts per million."

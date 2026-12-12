@@ -1,0 +1,10 @@
+gene,tissue,n_patients,median,q25,q75,pct_detected
+AR,Cortex,16,3.39,2.49,4.44,94
+AR,GBM,94,11.61,7.38,19.25,99
+AR,SVZ_tumor_free,43,5.84,3.23,8.46,98
+SRD5A1,Cortex,16,5.15,4.12,6.26,100
+SRD5A1,GBM,94,5.78,4.17,7.32,100
+SRD5A1,SVZ_tumor_free,43,3.62,2.76,4.34,98
+SRD5A2,Cortex,16,0.01,0,0.02,0
+SRD5A2,GBM,94,0.03,0,0.1,5
+SRD5A2,SVZ_tumor_free,43,0.01,0,0.06,0

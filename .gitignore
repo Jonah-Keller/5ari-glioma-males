@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
+*.log
+*/outputs/
+data/interim/
+data/reference/
+R_libs/

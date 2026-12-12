@@ -1,0 +1,6 @@
+Step,Dutasteride (n),Finasteride (n)
+New users meeting the eligibility criteria,"37,601","449,193"
+Excluded: prostate cancer (C61),"2,346","22,919"
+"Excluded: acquired absence of genital organs (Z90.7), not already excluded",411,"6,060"
+Eligible for matching,"34,844","420,214"
+Propensity-score matched,"34,471","343,167"
